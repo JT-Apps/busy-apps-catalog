@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/JT-Apps/corner-hit.git
-    commit_sha: a8c2b06ecc9522addc192b0c528ab62312baba34
+    commit_sha: 8b177fb0a1d07e6cde0a8957ffd1b228423be3d8
 
 category: art
 short_description: It does hit the corner. You just never know when.
